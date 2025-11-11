@@ -1,0 +1,406 @@
+:root {
+    --brand: #16a34a;
+    --bg: #f7faf9;
+    --card: #ffffff;
+    --ink: #0f172a;
+    --muted: #6b7280;
+    --ring: rgba(22, 163, 74, .3);
+    --shadow: 0 10px 20px rgba(2, 8, 20, .06);
+    --rad: 16px;
+}
+
+.ru-profile {
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 24px
+}
+
+/* Cover */
+.ru-cover {
+    height: 180px;
+    border-radius: 24px;
+    background: linear-gradient(120deg, #e7f7ee, #ecfdf5);
+    overflow: hidden
+}
+
+.ru-cover-grad::after {
+    content: "";
+    position: absolute;
+    inset: -20%;
+    background:
+        radial-gradient(800px 300px at 10% -10%, rgba(22, 163, 74, .15), transparent 60%),
+        radial-gradient(600px 250px at 90% 120%, rgba(16, 185, 129, .12), transparent 60%)
+}
+
+/* Header */
+.ru-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    margin-top: -64px;
+    padding: 16px 20px;
+    background: var(--card);
+    border-radius: 20px;
+    box-shadow: var(--shadow)
+}
+
+.ru-header-left {
+    display: flex;
+    gap: 16px;
+    align-items: center
+}
+
+/* Avatar como iniciales (sin imagen) */
+.ru-avatar {
+    position: relative
+}
+
+.ru-avatar-initials {
+    width: 96px;
+    height: 96px;
+    border-radius: 50%;
+    border: 4px solid #fff;
+    background: linear-gradient(160deg, #d1fae5, #bbf7d0);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #065f46;
+    font-weight: 900;
+    font-size: 32px;
+    box-shadow: var(--shadow)
+}
+
+.ru-edit-photo {
+    position: absolute;
+    bottom: -8px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: .82rem;
+    padding: 6px 10px
+}
+
+.ru-id .ru-h1 {
+    font-size: 1.5rem;
+    margin: 4px 0
+}
+
+.ru-alias {
+    color: var(--muted)
+}
+
+.ru-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 6px;
+    align-items: center
+}
+
+.ru-pill {
+    background: #eef7f0;
+    color: #065f46;
+    padding: 4px 10px;
+    border-radius: 999px;
+    font-weight: 600
+}
+
+.ru-place {
+    display: inline-flex;
+    gap: 6px;
+    align-items: center;
+    color: var(--muted)
+}
+
+.ru-dot {
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    background: var(--brand);
+    border-radius: 50%;
+    box-shadow: 0 0 0 4px rgba(22, 163, 74, .15)
+}
+
+.ru-header-right {
+    display: flex;
+    gap: 10px
+}
+
+.ru-h1,
+.ru-h2,
+.ru-h3 {
+    color: var(--ink);
+    font-weight: 800
+}
+
+.ru-h2 {
+    font-size: 1.25rem;
+    margin: 0
+}
+
+.ru-h3 {
+    font-size: 1.05rem;
+    margin: 0
+}
+
+.ru-btn {
+    appearance: none;
+    border: 1px solid #e5e7eb;
+    background: #fff;
+    color: var(--ink);
+    padding: 10px 14px;
+    border-radius: 999px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: transform .06s ease, box-shadow .2s ease
+}
+
+.ru-btn:hover {
+    box-shadow: 0 6px 16px rgba(2, 8, 20, .08)
+}
+
+.ru-btn:active {
+    transform: translateY(1px)
+}
+
+.ru-primary {
+    background: var(--brand);
+    color: #fff;
+    border-color: transparent
+}
+
+.ru-ghost {
+    background: #fff
+}
+
+.ru-link {
+    color: var(--brand);
+    font-weight: 700;
+    text-decoration: none
+}
+
+/* Stats */
+.ru-stats {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+    margin: 18px 0
+}
+
+.ru-stat {
+    background: var(--card);
+    padding: 14px;
+    border-radius: 16px;
+    box-shadow: var(--shadow)
+}
+
+.ru-stat-n {
+    font-size: 1.25rem;
+    font-weight: 800
+}
+
+.ru-stat-l {
+    color: var(--muted)
+}
+
+/* Secciones */
+.ru-section {
+    margin-top: 22px
+}
+
+.ru-sec-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 12px
+}
+
+/* Grid de cards */
+.ru-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 14px
+}
+
+@media (max-width:1024px) {
+    .ru-grid {
+        grid-template-columns: repeat(3, 1fr)
+    }
+}
+
+@media (max-width:720px) {
+    .ru-grid {
+        grid-template-columns: repeat(2, 1fr)
+    }
+}
+
+.ru-card {
+    display: block;
+    background: var(--card);
+    border-radius: 16px;
+    box-shadow: var(--shadow);
+    text-decoration: none;
+    color: inherit;
+    overflow: hidden
+}
+
+.ratio-4x3 {
+    aspect-ratio: 4/3
+}
+
+.ru-card-media {
+    background: #f3f4f6
+}
+
+/* Placeholder de producto (sin imagen) */
+.ru-thumb {
+    width: 100%;
+    height: 100%;
+    background:
+        linear-gradient(180deg, #f8fafc, #f1f5f9);
+    border: 2px dashed #e5e7eb;
+    border-radius: 12px;
+}
+
+/* Body card */
+.ru-card-body {
+    padding: 12px
+}
+
+.ru-card-title {
+    font-weight: 700;
+    margin: 0 0 6px
+}
+
+.ru-price {
+    font-weight: 800;
+    color: #111827
+}
+
+/* Quick settings */
+.ru-quick {
+    display: grid;
+    gap: 12px
+}
+
+.ru-quick-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: var(--card);
+    padding: 14px;
+    border-radius: 16px;
+    box-shadow: var(--shadow)
+}
+
+.ru-sub {
+    color: var(--muted);
+    margin: 2px 0 0
+}
+
+/* Switch */
+.ru-switch {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    cursor: pointer
+}
+
+.ru-switch input {
+    display: none
+}
+
+.ru-switch span {
+    width: 46px;
+    height: 26px;
+    background: #e5e7eb;
+    border-radius: 999px;
+    position: relative;
+    transition: .2s
+}
+
+.ru-switch span::after {
+    content: "";
+    position: absolute;
+    top: 3px;
+    left: 3px;
+    width: 20px;
+    height: 20px;
+    background: #fff;
+    border-radius: 50%;
+    box-shadow: var(--shadow);
+    transition: .25s
+}
+
+.ru-switch input:checked+span {
+    background: rgba(22, 163, 74, .35)
+}
+
+.ru-switch input:checked+span::after {
+    left: 23px;
+    background: var(--brand)
+}
+
+/* Modal */
+.ru-modal {
+    border: none;
+    border-radius: 18px;
+    padding: 0;
+    max-width: 520px;
+    width: 100%;
+    box-shadow: 0 30px 60px rgba(2, 8, 20, .2)
+}
+
+.ru-modal::backdrop {
+    background: rgba(2, 8, 20, .35)
+}
+
+.ru-modal-content {
+    padding: 16px 16px 12px;
+    background: #fff;
+    border-radius: 18px
+}
+
+.ru-modal-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 10px
+}
+
+.ru-modal-foot {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-top: 10px
+}
+
+.ru-x {
+    background: transparent;
+    border: none;
+    font-size: 18px;
+    cursor: pointer
+}
+
+.ru-field {
+    margin: 10px 0
+}
+
+.ru-label {
+    display: block;
+    font-weight: 700;
+    margin-bottom: 6px
+}
+
+.ru-text {
+    width: 100%;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    padding: 10px 12px;
+    font-size: 1rem
+}
+
+.ru-text:focus {
+    outline: 2px solid var(--ring);
+    border-color: transparent
+}

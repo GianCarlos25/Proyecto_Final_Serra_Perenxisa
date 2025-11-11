@@ -1,0 +1,521 @@
+:root {
+    --brand: #18b082;
+    /* verde REUSEIT */
+    --brand-700: #0f7c5c;
+    --bg: #f5f7f8;
+    --card: #fff;
+    --text: #0b1215;
+    --muted: #66737c;
+    --border: #e6ebee;
+    --radius: 14px;
+    --radius-lg: 18px;
+    --shadow: 0 1px 2px rgba(0, 0, 0, .04), 0 8px 24px rgba(2, 22, 18, .06);
+}
+
+.product-page {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px 16px 64px;
+}
+
+.breadcrumbs {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    color: var(--muted);
+    font-size: .95rem;
+    margin-bottom: 16px
+}
+
+.breadcrumbs a {
+    color: var(--muted);
+    text-decoration: none
+}
+
+.breadcrumbs a:hover {
+    color: var(--text)
+}
+
+.product-layout {
+    display: grid;
+    grid-template-columns: 1.25fr .9fr;
+    gap: 28px;
+    margin-bottom: 28px
+}
+
+@media (max-width:980px) {
+    .product-layout {
+        grid-template-columns: 1fr
+    }
+}
+
+.gallery {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+    padding: 14px;
+    box-shadow: var(--shadow)
+}
+
+.gallery__main {
+    aspect-ratio: 16/10;
+    background: #fff;
+    border-radius: 12px;
+    display: grid;
+    place-items: center;
+    overflow: hidden
+}
+
+.gallery__main img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover
+}
+
+.gallery__thumbs {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 10px;
+    margin-top: 12px
+}
+
+.thumb {
+    border: 1px solid var(--border);
+    background: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+    padding: 0;
+    height: 64px;
+    cursor: pointer
+}
+
+.thumb img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block
+}
+
+.thumb.is-active {
+    outline: 2px solid var(--brand)
+}
+
+.details {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+    padding: 18px;
+    box-shadow: var(--shadow)
+}
+
+.title {
+    font-size: 1.5rem;
+    margin: 0 0 8px
+}
+
+.meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    align-items: center;
+    color: var(--muted);
+    margin-bottom: 12px
+}
+
+.badge {
+    padding: 6px 10px;
+    border-radius: 999px;
+    font-size: .85rem;
+    border: 1px solid var(--border);
+    background: #f8fbfa
+}
+
+.badge--success {
+    border-color: #bfe9dc;
+    color: #107457;
+    background: #e8fbf5
+}
+
+.dot {
+    width: 4px;
+    height: 4px;
+    border-radius: 50%;
+    background: #cfd8dc;
+    display: inline-block
+}
+
+.price-row {
+    display: flex;
+    gap: 12px;
+    align-items: end;
+    margin: 10px 0 14px
+}
+
+.price {
+    font-weight: 700;
+    font-size: 1.9rem
+}
+
+.price.sm {
+    font-size: 1.1rem
+}
+
+.price-note {
+    color: var(--muted);
+    font-size: .95rem
+}
+
+.actions {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-bottom: 14px
+}
+
+.btn {
+    border: none;
+    border-radius: 999px;
+    padding: 10px 16px;
+    font-weight: 600;
+    cursor: pointer
+}
+
+.btn--primary {
+    background: var(--brand);
+    color: #fff
+}
+
+.btn--primary:hover {
+    background: var(--brand-700)
+}
+
+.btn--ghost {
+    background: #fff;
+    border: 1px solid var(--border)
+}
+
+.btn--light {
+    background: #f4f7f6;
+    border: 1px solid var(--border)
+}
+
+.link {
+    background: none;
+    border: none;
+    color: var(--brand);
+    cursor: pointer
+}
+
+.link.sm {
+    font-size: .95rem
+}
+
+.highlights {
+    margin: 0 0 1em 0
+}
+
+.ship h3 {
+    margin: 0 0 6px
+}
+
+.seller {
+    margin-top: 16px;
+    padding: 12px;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px
+}
+
+.seller__id {
+    display: flex;
+    align-items: center;
+    gap: 12px
+}
+
+.avatar {
+    width: 40px;
+    height: 40px;
+    border-radius: 999px;
+    background: var(--brand);
+    color: #fff;
+    display: grid;
+    place-items: center;
+    font-weight: 700
+}
+
+.seller__name {
+    font-weight: 600
+}
+
+.seller__stats {
+    color: var(--muted);
+    font-size: .9rem
+}
+
+.tabs {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow)
+}
+
+.tabs>input {
+    display: none
+}
+
+.tabs>label {
+    padding: 14px 18px;
+    display: inline-block;
+    cursor: pointer;
+    color: var(--muted)
+}
+
+.tabs>label:hover {
+    color: var(--text)
+}
+
+.tabs>input:checked+label {
+    color: var(--text);
+    font-weight: 600;
+    border-bottom: 2px solid var(--brand)
+}
+
+.tab-panels {
+    padding: 16px 18px;
+    border-top: 1px solid var(--border)
+}
+
+.panel {
+    display: none
+}
+
+#tab-desc:checked~.tab-panels .panel:nth-child(1),
+#tab-specs:checked~.tab-panels .panel:nth-child(2),
+#tab-qa:checked~.tab-panels .panel:nth-child(3) {
+    display: block
+}
+
+.bullets {
+    margin: 10px 0 0 18px
+}
+
+.safety {
+    margin-top: 14px;
+    padding: 10px 12px;
+    border-radius: 12px;
+    background: #f0fff8;
+    border: 1px dashed #bfe9dc;
+    color: #0f6b53
+}
+
+.specs {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px
+}
+
+.specs dt {
+    color: var(--muted);
+    font-weight: 500
+}
+
+.specs dd {
+    margin: 0
+}
+
+@media (max-width:700px) {
+    .specs {
+        grid-template-columns: 1fr
+    }
+}
+
+.qa {
+    margin-bottom: 12px
+}
+
+.qa__row {
+    display: flex;
+    gap: 8px
+}
+
+.qa input {
+    flex: 1;
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    padding: 10px 12px
+}
+
+.qa__list {
+    display: grid;
+    gap: 10px
+}
+
+.muted {
+    color: var(--muted);
+    font-size: .9rem
+}
+
+.more {
+    margin-top: 24px
+}
+
+.grid-cards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 14px
+}
+
+@media (max-width:1100px) {
+    .grid-cards {
+        grid-template-columns: repeat(3, 1fr)
+    }
+}
+
+@media (max-width:800px) {
+    .grid-cards {
+        grid-template-columns: repeat(2, 1fr)
+    }
+
+    .highlights {
+        margin: 0;
+        padding: 0 0 1em 1em;
+    }
+
+    .Entrega {
+        padding: 0 0 1em 1em;
+
+    }
+}
+
+@media (max-width:520px) {
+    .grid-cards {
+        grid-template-columns: 1fr
+    }
+}
+
+.card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: var(--shadow)
+}
+
+.card a {
+    text-decoration: none;
+    color: inherit;
+    display: block
+}
+
+.card img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    display: block
+}
+
+.card__body {
+    padding: 10px 12px
+}
+
+.card__title {
+    font-size: 1rem;
+    margin: 0 0 6px
+}
+
+.card__meta {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    color: var(--muted)
+}
+
+/* Borrar */
+
+/* 1) Reset móvil sano */
+html {
+    -webkit-text-size-adjust: 100%;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+img,
+video,
+canvas,
+svg {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* 2) Evitar overflow horizontal accidental */
+html,
+body {
+    width: 100%;
+    overflow-x: hidden;
+}
+
+/* 3) El contenedor nunca más ancho que pantalla */
+.product-page {
+    width: 100%;
+    max-width: 1200px;
+}
+
+/* 4) Galería: que el main nunca se pase y mantenga proporción */
+.gallery__main {
+    width: 100%;
+    aspect-ratio: 16 / 10;
+    overflow: hidden;
+}
+
+.gallery__main img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* 5) Thumbs: grid fluido que no fuerce 6 columnas en pantallas estrechas */
+.gallery__thumbs {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(56px, 1fr));
+    gap: 10px;
+    margin-top: 12px;
+}
+
+/* En móvil pequeño, opcional: carrusel horizontal con snap */
+@media (max-width: 520px) {
+    .gallery__thumbs {
+        display: grid;
+        grid-auto-flow: column;
+        grid-auto-columns: 64px;
+        overflow-x: auto;
+        scroll-snap-type: x mandatory;
+        -webkit-overflow-scrolling: touch;
+    }
+
+    .thumb {
+        scroll-snap-align: start;
+    }
+}
+
+/* 6) Grid principal: una columna antes (tu media ya estaba, lo refuerzo) */
+@media (max-width: 980px) {
+    .product-layout {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* 7) Tarjetas: que no “rompan” el ancho */
+.card img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    display: block;
+}

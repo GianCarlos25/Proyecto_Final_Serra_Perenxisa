@@ -1,0 +1,23 @@
+/* Layout base para que el footer quede al fondo y el main ocupe el alto disponible */
+html,
+body {
+    height: 100%;
+}
+
+body {
+    min-height: 100dvh;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1 0 auto;
+    /* el main crece y empuja al footer abajo */
+    padding-bottom: 2rem;
+    /* aire extra antes del footer */
+}
+
+/* El footer no se encoge */
+.site-footer {
+    flex-shrink: 0;
+}
